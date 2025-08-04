@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Man vs UFO Invasion - Arcade Shooter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-ui">
+            <div class="score-display">
+                <span id="score">Score: 0</span>
+                <span id="lives">Lives: 3</span>
+                <span id="level">Level: 1</span>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        
+        <div class="game-overlay" id="startScreen">
+            <div class="menu-content">
+                <h1>IRON MAN vs UFO INVASION</h1>
+                <p>Defend Earth from the alien UFO invasion!</p>
+                <div class="controls-info">
+                    <p><strong>Controls:</strong></p>
+                    <p>Arrow Keys / WASD - Fly Iron Man</p>
+                    <p>Spacebar - Fire Repulsor</p>
+                    <p>P - Pause</p>
+                </div>
+                <button id="startBtn">START MISSION</button>
+            </div>
+        </div>
+        
+        <div class="game-overlay" id="gameOverScreen" style="display: none;">
+            <div class="menu-content">
+                <h1>MISSION FAILED</h1>
+                <p id="finalScore">Final Score: 0</p>
+                <button id="restartBtn">RETRY MISSION</button>
+            </div>
+        </div>
+        
+        <div class="game-overlay" id="pauseScreen" style="display: none;">
+            <div class="menu-content">
+                <h1>MISSION PAUSED</h1>
+                <p>Press P to resume</p>
+            </div>
+        </div>
+        
+        <div class="game-overlay" id="levelComplete" style="display: none;">
+            <div class="menu-content">
+                <h1 id="levelCompleteTitle">AREA SECURED!</h1>
+                <p id="levelCompleteScore">Bonus: +1000</p>
+                <button id="nextLevelBtn">NEXT AREA</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>

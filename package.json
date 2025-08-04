@@ -1,0 +1,30 @@
+{
+  "name": "ironman-cl",
+  "version": "1.0.0",
+  "description": "A retro-style space arcade shooter with enhanced visual effects",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "game",
+    "arcade",
+    "shooter",
+    "html5",
+    "canvas",
+    "javascript",
+    "retro",
+    "space"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/ironman-cl.git"
+  },
+  "homepage": "https://yourusername.github.io/ironman-cl/",
+  "bugs": {
+    "url": "https://github.com/yourusername/ironman-cl/issues"
+  }
+}
